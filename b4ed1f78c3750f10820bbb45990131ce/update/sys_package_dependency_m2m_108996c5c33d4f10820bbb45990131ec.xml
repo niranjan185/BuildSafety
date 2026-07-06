@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Configuration Management (CMDB)" source="com.snc.cmdb">90f99ef508a003100a22e9371c04a4a9</dependency>
+        <min_version>1.1</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-29 02:46:46</sys_created_on>
+        <sys_id>108996c5c33d4f10820bbb45990131ec</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-29 02:46:46</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>
