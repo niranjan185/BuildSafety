@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-28 13:12:43</sys_created_on>
+        <sys_id>372f1b3cc3750f10820bbb4599013108</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2106073_builds_0_device_request.x_2106073_builds_0.admin</sys_name>
+        <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
+        <sys_security_acl display_value="x_2106073_builds_0_device_request">d72fd73cc3750f10820bbb45990131ff</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_372f1b3cc3750f10820bbb4599013108</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-28 13:12:43</sys_updated_on>
+        <sys_user_role display_value="x_2106073_builds_0.admin" name="x_2106073_builds_0.admin">05ed5f78c3750f10820bbb459901312c</sys_user_role>
+    </sys_security_acl_role>
+</record_update>
