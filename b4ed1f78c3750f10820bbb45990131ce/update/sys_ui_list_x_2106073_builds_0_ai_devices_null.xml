@@ -3,107 +3,122 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>name</element>
-            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d189d685c33d4f10820bbb45990131e5</list_id>
+            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">78bdeb2bc379c710820bbb4599013173</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
             <sum>false</sum>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>5589d685c33d4f10820bbb45990131e6</sys_id>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
+            <sys_id>f8bdeb2bc379c710820bbb4599013174</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>manufacturer</element>
-            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d189d685c33d4f10820bbb45990131e5</list_id>
+            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">78bdeb2bc379c710820bbb4599013173</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>1</position>
             <sum>false</sum>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>d989d685c33d4f10820bbb45990131e6</sys_id>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
+            <sys_id>70bdeb2bc379c710820bbb4599013175</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>location</element>
-            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d189d685c33d4f10820bbb45990131e5</list_id>
+            <element>device_category</element>
+            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">78bdeb2bc379c710820bbb4599013173</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>2</position>
             <sum>false</sum>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>5189d685c33d4f10820bbb45990131e7</sys_id>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
+            <sys_id>f4bdeb2bc379c710820bbb4599013175</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>short_description</element>
-            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d189d685c33d4f10820bbb45990131e5</list_id>
+            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">78bdeb2bc379c710820bbb4599013173</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>3</position>
             <sum>false</sum>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>d589d685c33d4f10820bbb45990131e7</sys_id>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
+            <sys_id>7cbdeb2bc379c710820bbb4599013175</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sys_class_name</element>
-            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d189d685c33d4f10820bbb45990131e5</list_id>
+            <element>model_number</element>
+            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">78bdeb2bc379c710820bbb4599013173</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>4</position>
             <sum>false</sum>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>5d89d685c33d4f10820bbb45990131e7</sys_id>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
+            <sys_id>f0bdeb2bc379c710820bbb4599013176</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>sys_updated_on</element>
-            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d189d685c33d4f10820bbb45990131e5</list_id>
+            <element>owned_by</element>
+            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">78bdeb2bc379c710820bbb4599013173</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>5</position>
             <sum>false</sum>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>d189d685c33d4f10820bbb45990131e8</sys_id>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
+            <sys_id>78bdeb2bc379c710820bbb4599013176</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>maintenance_schedule</element>
-            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">d189d685c33d4f10820bbb45990131e5</list_id>
+            <element>price</element>
+            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">78bdeb2bc379c710820bbb4599013173</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>6</position>
             <sum>false</sum>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>5989d685c33d4f10820bbb45990131e8</sys_id>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
+            <sys_id>fcbdeb2bc379c710820bbb4599013176</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>warranty_expiration</element>
+            <list_id display_value="x_2106073_builds_0_ai_devices" element="NULL" name="x_2106073_builds_0_ai_devices" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">78bdeb2bc379c710820bbb4599013173</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>7</position>
+            <sum>false</sum>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
+            <sys_id>74bdeb2bc379c710820bbb4599013177</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
@@ -117,10 +132,10 @@
             <sum>false</sum>
             <sys_class_name>sys_ui_list</sys_class_name>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
+            <sys_created_on>2026-07-07 03:19:26</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>d189d685c33d4f10820bbb45990131e5</sys_id>
+            <sys_id>78bdeb2bc379c710820bbb4599013173</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_2106073_builds_0_ai_devices</sys_name>
             <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
@@ -128,7 +143,7 @@
             <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
             <sys_update_name>sys_ui_list_x_2106073_builds_0_ai_devices_null</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-07 03:19:26</sys_updated_on>
             <sys_user/>
             <view display_value="Default view" name="NULL">Default view</view>
             <view_name/>

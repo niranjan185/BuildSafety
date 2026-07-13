@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>delivery_date</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-07 05:50:53</sys_created_on>
+        <sys_id>7caf88ffc379c710820bbb45990131b6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>delivery_date</sys_name>
+        <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
+        <sys_update_name>sys_ui_policy_action_7caf88ffc379c710820bbb45990131b6</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-07 05:50:53</sys_updated_on>
+        <table>x_2106073_builds_0_device_request</table>
+        <ui_policy display_value="hide the delivey date before order confirmed">4c8e67abc379c710820bbb459901312c</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=7caf88ffc379c710820bbb45990131b6"/>
+</record_update>

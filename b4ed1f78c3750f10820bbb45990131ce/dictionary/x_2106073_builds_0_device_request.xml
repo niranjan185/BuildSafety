@@ -1,3 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="931f173cc3750f10820bbb4599013148" extends="task" label="Device Request" max_length="40" name="x_2106073_builds_0_device_request" type="collection"/>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="931f173cc3750f10820bbb4599013148" extends="task" label="Device Request" max_length="40" name="x_2106073_builds_0_device_request" type="collection">
+        <element label="model" max_length="32" name="model" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Delivery date" max_length="255" name="delivery_date" type="glide_date_time"/>
+        <element label="Quantity" max_length="40" name="quantity" type="integer"/>
+        <element label="warranty Expiration" max_length="32" name="warranty_expiration" read_only="true" read_only_option="display_read_only" type="glide_date_time"/>
+        <element label="Device Description" max_length="32" name="device_description" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Price" max_length="32" name="price" read_only="true" read_only_option="display_read_only" type="currency"/>
+        <element label="Requestor Name" max_length="32" name="requestor_name" reference="sys_user" type="reference"/>
+        <element label="Device name" mandatory="true" max_length="32" name="device_name" reference="x_2106073_builds_0_ai_devices" type="reference"/>
+    </element>
 </database>

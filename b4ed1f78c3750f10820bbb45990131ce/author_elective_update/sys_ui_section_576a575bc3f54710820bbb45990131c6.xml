@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New section 1" section_id="576a575bc3f54710820bbb45990131c6" sys_domain="global" table="x_2106073_builds_0_ai_devices" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-06 07:16:46</sys_created_on>
+            <sys_id>6b6a575bc3f54710820bbb45990131e3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">576a575bc3f54710820bbb45990131c6</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-06 07:16:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New section 1</caption>
+            <header>false</header>
+            <name>x_2106073_builds_0_ai_devices</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-06 07:16:45</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>576a575bc3f54710820bbb45990131c6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_2106073_builds_0_ai_devices</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
+            <sys_update_name>sys_ui_section_576a575bc3f54710820bbb45990131c6</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-06 07:16:45</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</application>
+        <file_path/>
+        <instance_id>e1aa361feb694f9c3a48f459bad0cdca</instance_id>
+        <instance_name>dev413248</instance_name>
+        <name>sys_ui_section_576a575bc3f54710820bbb45990131c6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New section 1" section_id="576a575bc3f54710820bbb45990131c6" sys_domain="global" table="x_2106073_builds_0_ai_devices" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>short_description</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-06 07:16:46</sys_created_on><sys_id>6b6a575bc3f54710820bbb45990131e3</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 1" display_value="New section 1" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">576a575bc3f54710820bbb45990131c6</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-06 07:16:46</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New section 1</caption><header>false</header><name>x_2106073_builds_0_ai_devices</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-06 07:16:45</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>576a575bc3f54710820bbb45990131c6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2106073_builds_0_ai_devices</sys_name><sys_overrides/><sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package><sys_policy/><sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope><sys_update_name>sys_ui_section_576a575bc3f54710820bbb45990131c6</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-06 07:16:45</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-1054125586</payload_hash>
+        <record_name>Ai devices</record_name>
+        <reverted_from/>
+        <source>b2f21fd7c3b54710820bbb4599013145</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 07:16:46</sys_created_on>
+        <sys_id>eb6a575bc3f54710820bbb45990131ff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f364961290000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 07:16:46</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>af6a575b2ef54710318bc02d281535fe</update_guid>
+        <update_guid_history>af6a575b2ef54710318bc02d281535fe:-1054125586</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 07:17:28</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>6bc485fa00df4e74aded5d8090745531</sys_id>
+        <sys_metadata>576a575bc3f54710820bbb45990131c6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New section 1</sys_name>
+        <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
+        <sys_parent display_value="Ai devices">e77916c5c33d4f10820bbb45990131a5</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
+        <sys_scope_delete display_value="">7d86cc31e7bf4aef903d1e9ed09a1829</sys_scope_delete>
+        <sys_update_name>sys_ui_section_576a575bc3f54710820bbb45990131c6</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_576a575bc3f54710820bbb45990131c6">eb6a575bc3f54710820bbb45990131ff</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 07:17:28</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

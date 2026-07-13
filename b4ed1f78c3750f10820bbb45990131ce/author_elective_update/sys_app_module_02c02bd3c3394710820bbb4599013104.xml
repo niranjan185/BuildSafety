@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="BuildSafety">db7b1ec9c33d4f10820bbb4599013139</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>SEPARATOR</link_type>
+        <map_page/>
+        <mobile_title>D</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name/>
+        <order>100</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles/>
+        <route/>
+        <screen/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 07:45:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>02c02bd3c3394710820bbb4599013104</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DEVICES</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
+        <sys_update_name>sys_app_module_02c02bd3c3394710820bbb4599013104</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 07:45:26</sys_updated_on>
+        <timeline_page/>
+        <title>DEVICES</title>
+        <uncancelable>false</uncancelable>
+        <ux_list/>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</application>
+        <file_path/>
+        <instance_id>e1aa361feb694f9c3a48f459bad0cdca</instance_id>
+        <instance_name>dev413248</instance_name>
+        <name>sys_app_module_02c02bd3c3394710820bbb4599013104</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="BuildSafety">db7b1ec9c33d4f10820bbb4599013139</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>SEPARATOR</link_type><map_page/><mobile_title>D</mobile_title><mobile_view_name>Mobile</mobile_view_name><name/><order>100</order><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles/><route/><screen/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-07-06 07:45:26</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>02c02bd3c3394710820bbb4599013104</sys_id><sys_mod_count>0</sys_mod_count><sys_name>DEVICES</sys_name><sys_overrides/><sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package><sys_policy/><sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope><sys_update_name>sys_app_module_02c02bd3c3394710820bbb4599013104</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-07-06 07:45:26</sys_updated_on><timeline_page/><title>DEVICES</title><uncancelable>false</uncancelable><ux_list/><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>-263010238</payload_hash>
+        <record_name>DEVICES</record_name>
+        <reverted_from/>
+        <source>b2f21fd7c3b54710820bbb4599013145</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 07:45:26</sys_created_on>
+        <sys_id>abf0ebd7c3394710820bbb45990131c5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19f3663a0240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 07:45:26</sys_updated_on>
+        <type>Module</type>
+        <update_guid>6bf0ebd728394710add0165a417e9fc4</update_guid>
+        <update_guid_history>6bf0ebd728394710add0165a417e9fc4:-263010238</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="DEVICES">dc51a71bc3394710820bbb45990131a2</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-06 07:46:52</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>026701ff36fa4310801746e72fc5fe40</sys_id>
+        <sys_metadata>02c02bd3c3394710820bbb4599013104</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DEVICES</sys_name>
+        <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
+        <sys_scope_delete display_value="">7d86cc31e7bf4aef903d1e9ed09a1829</sys_scope_delete>
+        <sys_update_name>sys_app_module_02c02bd3c3394710820bbb4599013104</sys_update_name>
+        <sys_update_version display_value="sys_app_module_02c02bd3c3394710820bbb4599013104">abf0ebd7c3394710820bbb45990131c5</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-06 07:46:52</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

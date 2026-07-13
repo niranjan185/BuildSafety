@@ -4,97 +4,83 @@
             <element>name</element>
             <position>0</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>1189d6c5c33d4f10820bbb4599013194</sys_id>
+            <sys_created_on>2026-07-06 07:10:43</sys_created_on>
+            <sys_id>36099797c3f54710820bbb4599013134</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">11899ac1c33d4f10820bbb4599013103</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-06 07:10:43</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>asset_tag</element>
+            <element>manufacturer</element>
             <position>1</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>1989d6c5c33d4f10820bbb4599013195</sys_id>
+            <sys_created_on>2026-07-06 07:10:43</sys_created_on>
+            <sys_id>ba099797c3f54710820bbb4599013135</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">11899ac1c33d4f10820bbb4599013103</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-06 07:10:43</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>assigned_to</element>
+            <element>device_category</element>
             <position>2</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>9589d6c5c33d4f10820bbb4599013196</sys_id>
+            <sys_created_on>2026-07-06 07:10:43</sys_created_on>
+            <sys_id>76099797c3f54710820bbb4599013136</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">11899ac1c33d4f10820bbb4599013103</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-06 07:10:43</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>category</element>
+            <element>.split</element>
             <position>3</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>1589d6c5c33d4f10820bbb4599013197</sys_id>
+            <sys_created_on>2026-07-06 07:10:43</sys_created_on>
+            <sys_id>32099797c3f54710820bbb4599013137</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">11899ac1c33d4f10820bbb4599013103</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-06 07:10:43</sys_updated_on>
             <sys_user/>
-            <type/>
+            <type>.split</type>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>fault_count</element>
+            <element>model_number</element>
             <position>4</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>9189d6c5c33d4f10820bbb4599013198</sys_id>
+            <sys_created_on>2026-07-06 07:10:43</sys_created_on>
+            <sys_id>fa099797c3f54710820bbb4599013137</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">11899ac1c33d4f10820bbb4599013103</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-06 07:10:43</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
         <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>install_date</element>
+            <element>owned_by</element>
             <position>5</position>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>1189d6c5c33d4f10820bbb4599013199</sys_id>
+            <sys_created_on>2026-07-06 07:10:43</sys_created_on>
+            <sys_id>b6099797c3f54710820bbb4599013138</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_ui_formatter/>
             <sys_ui_section caption="NULL" display_value="" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">11899ac1c33d4f10820bbb4599013103</sys_ui_section>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
-            <sys_user/>
-            <type/>
-        </sys_ui_element>
-        <sys_ui_element action="INSERT_OR_UPDATE">
-            <element>install_status</element>
-            <position>6</position>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-06-29 02:46:50</sys_created_on>
-            <sys_id>9d89d6c5c33d4f10820bbb4599013199</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_ui_formatter/>
-            <sys_ui_section caption="NULL" display_value="" name="x_2106073_builds_0_ai_devices" sys_domain="global" view="Default view">11899ac1c33d4f10820bbb4599013103</sys_ui_section>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-06-29 02:46:50</sys_updated_on>
+            <sys_updated_on>2026-07-06 07:10:43</sys_updated_on>
             <sys_user/>
             <type/>
         </sys_ui_element>
