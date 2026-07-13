@@ -7,6 +7,7 @@
         <element label="Device Description" max_length="32" name="device_description" read_only="true" read_only_option="display_read_only" type="string"/>
         <element label="Price" max_length="32" name="price" read_only="true" read_only_option="display_read_only" type="currency"/>
         <element label="Requestor Name" max_length="32" name="requestor_name" reference="sys_user" type="reference"/>
+        <element label="Total amount" max_length="20" name="total_amount" read_only="true" read_only_option="display_read_only" type="currency"/>
         <element label="Device name" mandatory="true" max_length="32" name="device_name" reference="x_2106073_builds_0_ai_devices" type="reference"/>
     </element>
 </database>
