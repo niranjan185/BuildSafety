@@ -5,6 +5,7 @@
         <element label="Quantity" max_length="40" name="quantity" type="integer"/>
         <element label="warranty Expiration" max_length="32" name="warranty_expiration" read_only="true" read_only_option="display_read_only" type="glide_date_time"/>
         <element label="Device Description" max_length="32" name="device_description" read_only="true" read_only_option="display_read_only" type="string"/>
+        <element label="Remainder Pickup" max_length="255" name="remainder_pickup" type="glide_date_time"/>
         <element label="Price" max_length="32" name="price" read_only="true" read_only_option="display_read_only" type="currency"/>
         <element label="Requestor Name" max_length="32" name="requestor_name" reference="sys_user" type="reference"/>
         <element label="Total amount" max_length="20" name="total_amount" read_only="true" read_only_option="display_read_only" type="currency"/>

@@ -5,7 +5,7 @@
         <active>true</active>
         <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
-        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=2494000,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=446538000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>29000</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
@@ -16,7 +16,7 @@
         <flow_priority>MEDIUM</flow_priority>
         <generation_source/>
         <internal_name>order_ai_device</internal_name>
-        <label_cache>[{"name":"Service Catalog_1.request_item.estimated_delivery","label":"Trigger - Service Catalog➛Requested Item Record➛Estimated delivery","reference":"","reference_display":"Estimated delivery","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"sc_req_item","column_name":"estimated_delivery","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["delivery_date"]}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.businesss_justification","label":"3 - Get Catalog Variables➛businesss_justification","reference":"","reference_display":"businesss_justification","type":"multi_small","base_type":"multi_small","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["description"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.total_amount","label":"3 - Get Catalog Variables➛total_amount","reference":"","reference_display":"total_amount","type":"string","base_type":"string","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["total_amount"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_quantity","label":"3 - Get Catalog Variables➛choose_quantity","reference":"","reference_display":"choose_quantity","type":"string","base_type":"string","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["quantity"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.delivery_details","label":"3 - Get Catalog Variables➛delivery_details","reference":"","reference_display":"delivery_details","type":"string","base_type":"string","usedInstances":{},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_company","label":"3 - Get Catalog Variables➛requestor_company","reference":"core_company","reference_display":"Company","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"dc1dffd1-c1e3-4d51-b9c8-f584ef938776":["requested_item"],"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["record"],"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf":["record"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["ah_requested_item"]},"attributes":{"default_search_field":"number"}},{"name":"{{static.4ffb79dcc34a0f10820bbb4599013159}}","label":"Release Management","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf":["approval_conditions"]}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_your_ai_device","label":"3 - Get Catalog Variables➛choose_your_ai_device","reference":"x_2106073_builds_0_ai_devices","reference_display":"Ai devices","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_name.first_name","label":"3 - Get Catalog Variables➛requestor_name➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["comments"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["comments"]}},{"name":"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_name","label":"3 - Get Catalog Variables➛requestor_name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_your_ai_device.name","label":"3 - Get Catalog Variables➛choose_your_ai_device➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_2106073_builds_0_ai_devices","column_name":"name","choices":[{"order":0.0}],"usedInstances":{"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["comments"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["short_description"]}}]</label_cache>
+        <label_cache>[{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_your_ai_device.name","label":"3 - Get Catalog Variables➛choose_your_ai_device➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_2106073_builds_0_ai_devices","column_name":"name","choices":[{"order":0.0}],"usedInstances":{"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["comments"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["short_description"]}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_name","label":"3 - Get Catalog Variables➛requestor_name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_name.first_name","label":"3 - Get Catalog Variables➛requestor_name➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["comments"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["comments"]}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_your_ai_device","label":"3 - Get Catalog Variables➛choose_your_ai_device","reference":"x_2106073_builds_0_ai_devices","reference_display":"Ai devices","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"{{static.4ffb79dcc34a0f10820bbb4599013159}}","label":"Release Management","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf":["approval_conditions"]}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"dc1dffd1-c1e3-4d51-b9c8-f584ef938776":["requested_item"],"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["record"],"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf":["record"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["ah_requested_item"]},"attributes":{"default_search_field":"number"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_company","label":"3 - Get Catalog Variables➛requestor_company","reference":"core_company","reference_display":"Company","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.delivery_details","label":"3 - Get Catalog Variables➛delivery_details","reference":"","reference_display":"delivery_details","type":"string","base_type":"string","usedInstances":{},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_quantity","label":"3 - Get Catalog Variables➛choose_quantity","reference":"","reference_display":"choose_quantity","type":"string","base_type":"string","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["quantity"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.total_amount","label":"3 - Get Catalog Variables➛total_amount","reference":"","reference_display":"total_amount","type":"string","base_type":"string","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["total_amount"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.businesss_justification","label":"3 - Get Catalog Variables➛businesss_justification","reference":"","reference_display":"businesss_justification","type":"multi_small","base_type":"multi_small","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["description"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"Service Catalog_1.request_item.estimated_delivery","label":"Trigger - Service Catalog➛Requested Item Record➛Estimated delivery","reference":"","reference_display":"Estimated delivery","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"sc_req_item","column_name":"estimated_delivery","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["delivery_date"]}}]</label_cache>
         <master_snapshot>0dd720fdc3cac750820bbb45990131a1</master_snapshot>
         <master_snapshot_digest/>
         <name>Order Ai Device</name>
@@ -37,7 +37,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>1a9f547dc38ac750820bbb4599013154</sys_id>
-        <sys_mod_count>35</sys_mod_count>
+        <sys_mod_count>37</sys_mod_count>
         <sys_name>Order Ai Device</sys_name>
         <sys_overrides/>
         <sys_package display_value="BuildSafety" source="x_2106073_builds_0">b4ed1f78c3750f10820bbb45990131ce</sys_package>
@@ -45,11 +45,11 @@
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_update_name>sys_hub_flow_1a9f547dc38ac750820bbb4599013154</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:56</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:39</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record>fc2964b1c30ec750820bbb459901316f</version_record>
+        <version_record>6d07c3d3c3ca0790820bbb459901319a</version_record>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=1a9f547dc38ac750820bbb4599013154"/>
     <sys_variable_value action="delete_multiple" query="document_key=1a9f547dc38ac750820bbb4599013154"/>
@@ -306,14 +306,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:06:40</sys_created_on>
         <sys_id>96ef14bdc38ac750820bbb4599013150</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:50</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:34</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -357,7 +357,7 @@
         <action_type_parent/>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Order Ai Device">1a9f547dc38ac750820bbb4599013154</flow>
         <generation_source/>
@@ -367,10 +367,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:20:47</sys_created_on>
         <sys_id>01236c35c3cac750820bbb4599013109</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:51</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:35</sys_updated_on>
         <ui_id>f3dc7a87-5e96-46b7-82b6-81d9c5420306</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+2V30/bMBDH/xUrz22UNG1p+zYNIfEwkGDihYHl2JfGkhMH2ylkVf/3nfMDOhioQkzTtPUpvtyP79194l5vAymCVRBNRBQv4zlP4iSZRNFkMY3TeZLGE5EwAAhGQckKQM8NUzVYPLcPaLCOOfhWR1EikluuiwJKZ7tzDg0ZbbeCxyLLRDzmMSTjqZjF43TJF+NstphCtkwWR0fz0MAd5nXaUF8ozKSxrn3c7Uija0OYJAI2kgMhB6bkudYWqI+mTNIuOuxz5sySFKAktuZgbVYr1RAhbcUcz0EQVgoiHbmXShEDjOdeBdmAaYjVusQBeGfFmqt/fQ48l0oYKIPV9c0oqJjBxA5MsNo+e+WaCqhiKSgc11cocHoOSDe/0cEcDglOJChhfwGmL4Nn1xegm76ANsKriqNoFMCDg1IAlsyYsjAKCuyT4dSbYOVMjQbsVZyXqnn0yGXpMG3gfR+s/I414nnU/rx3Btgnh87j8Uh7SDozLgInf145iYNrLY6lqo/hWtVFedY14/GCjNXKDXihpcYlCqi8cC+l05ld5vr+Yqh3Isu2yV6z0pypxxNzzsi0djgl3A0o8IjSglWVLNe0Mnoj22CUUoRrhYcwU/oea1q5LkPGve4Qx8TCE7Qft+YrZqRv4gumweBd2zy9q33dro1eMG17bhtuefaulhtZuU+YeAO9zN2ov5Km8CYK8dPmDXDc7d6VtN1egmk/kc8oVuk1jYfvikrkYrd7+fm+G+RjzWs/SHJ6PFB8gPQh+mLQ/ryXnmLRZ6dS7CP8UQRP/7P7O9hNZ28BwJdP+97LufeXyini2qL6EtSLDmS8mk+79++8f31hctYVPlT0T8GvNDFcv/u2ntvZh3G7+EPc9or+MnBfw/XmB2HwQA//CQAA</values>
@@ -381,7 +381,7 @@
         <action_type_parent/>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
         <display_text/>
         <flow display_value="Order Ai Device">1a9f547dc38ac750820bbb4599013154</flow>
         <generation_source/>
@@ -391,13 +391,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:26:44</sys_created_on>
         <sys_id>24846cf5c3cac750820bbb45990131e6</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:51</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:35</sys_updated_on>
         <ui_id>bc0b3766-3b93-4bac-9c30-851d952fd509</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1W30/bMBD+V6o8t5XdtKXt2zTEGyDBxAtdLce+tJ4cO9hOoav6v++cHwW2IQGaNG0iT/H57rvv7j47ud0nSiaLZCqBzOd0KlKapiNCRrMxzaZpRkcy5UCzpJ8YXgB6brmuwOO6fkGDhK0SwOL2siIklfu9FFTmuaQDQSEdjOWEDrK5mA3yyWwM+TydnZxMh2JjrQe2s5VjXLEG5nBYObjDBMG6t0M+D0UsYYuSm907QdpoxLmruAkqvA2oLbCLRRgfeGgrSskq2MA144WtTGiM5JXITyMRlpelsziOBqRZgVxx79XaFGACWztblS35ZSKVLzXfLZPFMjnFdx7EpnfODV9D9F4m/WUz3dqD0BORTiZEpISTnJLZiGRZNp7M54SiWkjt7neeKflK/8NKghdOlUFZ86aWZpVXBrz37Fvlg8qV4BHjEBG12oLbMXls8X5/DS6KqveZY7/smtFuuEwFKIb4ogp0l6yLPhxQ2G17bj70/aHv/1HfYqO0dGCSxe3XflJyh1oK4JLF/qetsCuBaZ6BxmPwBQpsaoBecy76r/5udABnCrT0v/mQxDS4Dm0Ctm0TWCcjK9pP4CGAkYAJc6499JOCG+yDdbtkEVyFBgdcXhq9O3pslAkImkTfB6++YwY6JfUTvXPAKgU0Hscla5XTmFHf2NzLeoqNJfBMtzHC6qowF00p8dKAnFc6dJcGWio8GxLKSDxSaXjm1xt7f9XlO1OmLrHlrK3g+rjiITiVVQF7hJMBXWuXFSh/ZdYsngFVByOVYrjWuBjm2t5jzngshlxE3kNsEx+eof20Nt9wp2IR5wiDwYe6+HiEdVdGS5jVNdcF15dNdG00/QmBt9DSPPS7HwgKZPKiEGD8OPcnmI8/EQ9sRMmUnKQsq1CCnpH2wmSton+9l0/r/d7Vcf+duo50ehcNndeW8iz4hdI6WT+1tZImf0rSs78k5pbRP6bmlzT89QenEQx+BgsAAA==</values>
+        <values>H4sIAAAAAAAA/+1W30/bMBD+V6o8t5XdtKXt2zTEGyDBxAtdLce+tJ4cO9hOoav6v++cHwW2IQGaNG0iT/H57rvv7j47ud0nSiaLZCqBzOd0KlKapiNCRrMxzaZpRkcy5UCzpJ8YXgB6brmuwOO6fkGDhK0SwOL2siIklfu9FFTmuaQDQSEdjOWEDrK5mA3yyWwM+TydnZxMh2JjrQe2s5VjXLEG5nBYObjDBMG6t0M+D0UsYYuSm907QdpoxLmruAkqvA2oLbCLRRgfeGgrGpFVsIFrxgtbmdAYySuRn0YiLC9LZ3EcDUizArni3qu1KcAEtna2Klvyy0QqX2q+WyaLZXKK7zyITe+cG76G6L1M+stmurUHoScinUyISAknOSWzEcmybDyZzwlFtZDa3e88U/KV/oeVBC+cKoOy5k0tzSqvDHjv2bfKB5UrwSPGISJqtQW3Y/LY4v3+GlwUVe8zx37ZNaPdcJkKUAzxRRXoLlkXfTigsNv23Hzo+0Pf/6O+xUZp6cAki9uv/aTkDrUUwCWL/U9bYVcC0zwDjcfgCxTY1AC95lz0X/3d6ADOFGjpf/MhiWlwHdoEbNsmsE5GVrSfwEMAIwET5lx76CcFN9gH63bJIrgKDQ64vDR6d/TYKBMQNIm+D159xwx0SuoneueAVQpoPI5L1iqnMaO+sbmX9RQbS+CZbmOE1VVhLppS4qUBOa906C4NtFR4NiSUkXik0vDMrzf2/qrLd6ZMXWLLWVvB9XHFQ3AqqwL2CCcDutYuK1D+yqxZPAOqDkYqxXCtcTHMtb3HnPFYDLmIvIfYJj48Q/tpbb7hTsUizhEGgw918fEI666MljCra64Lri+b6Npo+hMCb6Gleeh3PxAUyORFIcD4ce5PMB9/Ih7YiJIpOUlZVqEEPSPthclaRf96L5/W+72r4/47dR3p9C4aOq8t5VnwC6V1sn5qayVN/pSkZ39JzC2jf0zNL2n46w/c4jpsBgsAAA==</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=24846cf5c3cac750820bbb45990131e6"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -405,7 +405,7 @@
         <action_type_parent/>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>330ba3abc31013002841b63b12d3aee8</compiled_snapshot>
         <display_text/>
         <flow display_value="Order Ai Device">1a9f547dc38ac750820bbb4599013154</flow>
         <generation_source/>
@@ -415,10 +415,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:14:24</sys_created_on>
         <sys_id>b3a1ac71c3cac750820bbb4599013161</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:51</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:35</sys_updated_on>
         <ui_id>dc1dffd1-c1e3-4d51-b9c8-f584ef938776</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1VyW7bMBD9FUNnw9DiJfYtbRAghzZAXOQSFARJDW2i1BKSsuMa+fcOtdmxHMdoGqBAe9QsnDcz740etp6MvZk3YT6jEWU8Cvwg8v3wYhiwccSCMI4oiInX91KaAEZyaqnKFmRFtaRMgUHXiqrC+UbTgIuIjnh0MeaTkX8R+oyx4Wg6xUcDEDNpISFZbmWWkhTWfSZEzMR4ejwh6CYMw2HMucAKPu0msEknIRAjOvJFgBWOJITdCvGUToY8innEj0CKoJMA0wgTxPR4AutWAOrHfPhaD+PwMAEHHEuTK7q5/z/nj50zX0oVa0i92cP3vpdTjZy3oL3Z9sBlNzkQRRkoXMdcFWbZ+1TwH2DxkXMF1aR/rhTVu99T1AmxudLoMq4oa2pmOnYww74HTxbSGBCDoMpA30toGlOb6U1r0UDj21TtDEuZWnzSc8FPRv7E94PQ930XKgCb5lC5209SM7Iy82UmOdyWk6ws1qGtnZkqkvRr1ZDjMghaKNtwGS2Fwfcgd7AdjhqUmC+z9V1T8FqmZYe1U2WcqvaLWqslKyzOBzclDREKTZDu5ob7hXIoXpmCRUFBguVIQvNcpguS62wlyxKIOBksFH4MhMrWCM3IRTqg3LU3wFnSwTXar0pzs7Qv+Awmu1nGQHSRWpkAKQ8jkSmyzKwkUmzmWV248jLlqsDIBEchNVZpoYI1uzA3mj0QoMlaV5XakFxjjl4BMdgSt2WTtctkhcZdNcs45PtzuVDyWLhRVqupl0CqPWKA4Vrm9hJ7X0E97+d+/dNgpzke7HiMhZEtFkhDaAdl78cRRUMmJuErB20M3RN46wjfu7zpXcEKuWd+W7wtwxrlntFVk/utbqvXSPgG2zI9FFwr5t7c7fPNQdSi1ntgakkHpyXtNn2eoqPwpZyNJWZjXgAxBB9umUhMBf2Y6N9u+O+6CR+ldrw1GpLM1iIj+wNuRIiQcZRU8+XOeNaVeLc+xSkmA93RUsNjAQZvx6Ewt9s53hZcZENxEgzq4DL0+bkrzT8oxbcbaP/BBUsk3vy4d1fBO9Hc62LzP0xsHKnx2AA4pqi7BmWpqX9GQBkOksQ6y/O6uXcx//sv9bEVMNAMAAA=</values>
@@ -429,7 +429,7 @@
         <action_type_parent/>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
         <display_text/>
         <flow display_value="Order Ai Device">1a9f547dc38ac750820bbb4599013154</flow>
         <generation_source/>
@@ -439,10 +439,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:06:52</sys_created_on>
         <sys_id>ddffd0b9c38ac750820bbb459901311b</sys_id>
-        <sys_mod_count>4</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:51</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:35</sys_updated_on>
         <ui_id>bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1XbW+bMBD+KxGf08yEl0C/Vas6ddpWqe36paqQsY/GkwMpmL4syn/fGUxgyUqjJtU2qV+i+Mz5nnvuOXNcLyzBrUMLXN/x8GeSOMQe2yQAPwhYSCgLfN9zHWtopXQG+CSdz/PsnsooB1pkKW7gotQ7+JeLYi7p01VrYVMheQ6pdXh9M7TmNMdTFOTW4WJtSz3NIZI0BomOFyoX6S26bwuucTwy6AbnDbpnYeuAuFE0obKca1zjoQWPClIOGDqhsoChNaMppyrLn1YWPIWfpbI1TEWq6oxn9LEQP/Fo2yf6wQQwR2boWC0jQ1XDUiYYnM2VQGiVRdFYNhRmspyl3+o8NMmQ0FKqDsllgefBXIPWKAyk5GKaPZw3AU9EWuVnNmXGqFytqEIW4lJBoQtTiss1bmrLl/XqgIQZRoxmyC5aIk2xqKIg6NnoVuJilMjsAdEV4jYdUaYzHCGZdHSC9uPKfEVzodP9isegsw73PRV3JZzq6vvj2A9JwA94QuIDN3C8A8qAHIBve+Bxn3m2Yy0raqO7UidVk2ToiGpG8YGC5WKujhDCPZjMl0Ojf2InYwjDMYltQhxCAo+RwIHYmfgTh/LgD0JKBEjekX+zsdkGnZ3XtcOJDjWoFDDcGu9GS5wYwM8lYhqiWkZpHWzvTREQ8pe6QuXlLk3xNlp/Sbd1wi+Il/WKATqX94+szNMe7UZTUVQlfVbDnSf2peUt4DfOn2v861JeT6tHyc67kv9hJU+CPikw0pY8B4YV7Uh4sbiA/B5ZHnxEnDK7jexRDvgSKVQkFMyWyz3OJ8cZKzWHg9PjRsVbQG+8zxvs67kY3XJzeiR4K1zSL9xaE9vo1hm/q3bP96/XV/okbCvNS6SEKnijqZlNgZcSBscY4sOl6FyxLyNcSbus/f8IupmZTaDKHCnRvWC9vV2w7n86Pr/dVBytJklUJrbTzmOv26sL6Ihg9f5nWcqFxlt0RFzPmFAcpU+frheLQlEl2MhNkngScsYcl5IEv9swThy7XhgS27G9cLm82VT/Lke9rm3ab0aUdNG0zBbUrO5z49dLlWmd9jvUOJm2cfd1vf+9seTf7JtdWyRmve911ta95q5tioJFOIBUw8emzM/r0QT44LTef512L3XM36bpLfD+5ryJ3yi1Wq5Nz/Yep+d3ke4u0ptfRwqN78ATAAA=</values>
@@ -453,7 +453,7 @@
         <action_type_parent/>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>af51fd0e73141300612c273ffff6a785</compiled_snapshot>
         <display_text/>
         <flow display_value="Order Ai Device">1a9f547dc38ac750820bbb4599013154</flow>
         <generation_source/>
@@ -463,10 +463,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:10:46</sys_created_on>
         <sys_id>eed02431c3cac750820bbb4599013167</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:51</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:35</sys_updated_on>
         <ui_id>474ef39c-a989-474a-aae9-30ad6fc1ff48</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1YTY/bNhD9K4JODeBVJctfu7e2iwV6SAJ0g/QQpwQljixiaVGhKDuu4f/eoURZ9tpWjF3vIkXik8WvefPmDTWjT2uXM/fGHUfDIGE+jMNgEIS+Pwr6cX8cJvgb0XEEbs/N6BxwZUw1FXJGFlRxGgkocGpBRWnm8C/jRS7o6mM7EqdcMAWZe/Ppc8/NqcJzNCj3Zv1oSq9yIIJGIHDjvSiL1Pm9jB9A4yHngmy2/1GjdD7uoOxwwJjGqcIYjRqbUjEDc9Rz4auGjAFiSKgooOfOacaolmq1HVFA2ftMtAMpz3RNwJx+Lfi/eH7Q933fLE0AnY4tP9tHYrlraJM8hve55jKrR7RBayelKOfZu9ohwzoktBR6h/WywPMgN7ANDgsquU/l8q/G4B3PKg/tpJAxFdsnqrXiUamRH4wUL0gicAiyljeSAVSkuNUWNAoC5miOzGme82xGciUXvDKBiOfeTOCDlwi5RGgFn2UejY17HnJJvTscv62Gm6C9xWNwc88tZKmQn4YArmFOZMUMYliaBbHiuaF7mbT4fnljhJPFomRA5kgPV2h5Ow0aPXO1KsHStQMMFFmq2rpdsqkCRb6UhqKacksuqeOzaVD8hj4twPK46dkEo0mXdieTVp80rR0l1XObXEWM48XDYY61E09LtQ/GmvOutnYu2KObT3hgs2tvzCaXf7HkmrxKZu0EoZ64PRWLCyfgS6UWFWZPBbu6C7cZgRlf69lyU+f4c9MgHHcpi472RFSkUmnjT3WgiVabDQwWGERHwZcSCu0kUjnrNYsDliQsuIoDCK8GbBhcRdfx5CoZTgaQXIeT8XjkYfglxmaFdwqhnNQHecbqZnOYXC9m54mvRdRENmvy9Aw2txsNl87tHpfdTDfvxMaizdj+z9fhS2Xjc5NrHHbKwd8LuVU0MGJepzuZtV7fg6pEb4soEnh2cbX0WJY8Wc9b8rc13rd9aPdaD5w/aw86nLNiVjvmrJ6Dbj2b2/A8OYf9fS3jnYowGgDHZH3gwI8gciQeiSRMyTy3zl2kwEo678Jop8BCrjEAGkjTCTxKgJeU9xkot5WVhdmk4SOVn/LitNKHF7u5j0gdUXRJ/ZEPP4bQ8a2KpRVQFaevpPL+3i24pFzv6Do4FLat9Z7YN+DmX+9s63cuumbz3zW2A7BWvpGUAmjWindwMfEOXqXmsMwe7xJ2ms7vXsbPLkq6a9R4TwQJB8F2vyjRwkCq3JopWebT0vdDtp42Qp66N1PXsEt1nDpvaUZnFQlTtzetD6lW+ME4DodDPw596ieBP+n7URQNhtfXfhAiqmp5sSoIZ2eu3/yDnBpLRQ0phZXTO7c1sOWJVFU37CVcYW1VdwaOswQnpQvTcsSAfDLHdBBOlQYOCt7MUwXOUqoHjLIjM4fXfYlOwWGWCm8Lj+AeYhaTTKJQLIHn4WQgEIHCtzVoykVxrPT7GaHvLkJPvM6beqOObO/s9G0OuGuS90g+N5+AmqJlYW3Y2z282O0+Gh40le03ma7K5EPzCe2SlUndPfzPbnSe5aUuvP2veCdu+c//AUnds/5BGAAA</values>
@@ -492,10 +492,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:08:38</sys_created_on>
         <sys_id>d750e0fdc38ac750820bbb459901317c</sys_id>
-        <sys_mod_count>9</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:51</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:35</sys_updated_on>
         <ui_id>1221a9bd-21ce-4ea9-8632-df050a0fbe82</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1VXWvbMBT9K0XPSZDtOE3yVjYKgW6FtfRlK0YfV4moInmS3DYL+e+78kdatpSN0cc9BOyj+3HOvUfOnrgm1k0Mt+4iBL22ZPn1fkS0TRg+74ky7unKrbVY2RCZFXCzCytJlkSelxSokqKYM4HP85xyzqflYkGzIjsXZEQs2wJGCmeljtpZhB6ZaRK232OsmnE6G88VZ+NpXvDxAuh0DFPKZhJ/nKsJq2vvMKfC3hEOh28NpYXsUJBYT+pQG7a7e+eyYqON9NCPo2YelUTwZLn/5SjuaqgM42Cw+0302q4xXacBLVipyoyWoshnRU5pPp9mfFbwLJcFg+kM44bED68mdGJoqQlCYSjvvExccjoi8BzBSuS8VMwEGJEts5JF53dkGX2DgAcmr63ZHSM22kasRlLsc9A/IFWiNEUqQGECutPja9UPuYPFxmkB13XLrUUi46bPEc40W/u5k5DWA4o1Jg7rQaQJWA/qRDrR6Dmpm417+jI0vNS2FdgfGieYOb6xiGPgTYSQtgEGtlio2uLycDhV2qBuk5HLdrI2+DJJHsamyd8TJhLxCc6ITS4R/9jCd8zrpOITlsFk3GCogvC6HrS1zcmhnUr1vUl8On29kqobBgZ0aRfY5hF60ofR+96jqgVeLpPYgHg4U86fDcb+/WacjHkPmyvKVLYQ2Wmbs+KUzc+uWuRtZW84PvuD43vkryxflv8d/9rxiSZnQYuq/fpjufT9+GfL3yd7di1C5yEJQgdkcpuw1fAPkw52uPV0MV6gJ+cfkoYX7PATcstAKqsGAAA=</values>
@@ -566,7 +566,7 @@
         <description/>
         <flow_priority>MEDIUM</flow_priority>
         <internal_name>order_ai_device</internal_name>
-        <label_cache>[{"name":"Service Catalog_1.request_item.estimated_delivery","label":"Trigger - Service Catalog➛Requested Item Record➛Estimated delivery","reference":"","reference_display":"Estimated delivery","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"sc_req_item","column_name":"estimated_delivery","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["delivery_date"]}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.businesss_justification","label":"3 - Get Catalog Variables➛businesss_justification","reference":"","reference_display":"businesss_justification","type":"multi_small","base_type":"multi_small","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["description"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.total_amount","label":"3 - Get Catalog Variables➛total_amount","reference":"","reference_display":"total_amount","type":"string","base_type":"string","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["total_amount"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_quantity","label":"3 - Get Catalog Variables➛choose_quantity","reference":"","reference_display":"choose_quantity","type":"string","base_type":"string","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["quantity"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.delivery_details","label":"3 - Get Catalog Variables➛delivery_details","reference":"","reference_display":"delivery_details","type":"string","base_type":"string","usedInstances":{},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_company","label":"3 - Get Catalog Variables➛requestor_company","reference":"core_company","reference_display":"Company","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"dc1dffd1-c1e3-4d51-b9c8-f584ef938776":["requested_item"],"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["record"],"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf":["record"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["ah_requested_item"]},"attributes":{"default_search_field":"number"}},{"name":"{{static.4ffb79dcc34a0f10820bbb4599013159}}","label":"Release Management","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf":["approval_conditions"]}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_your_ai_device","label":"3 - Get Catalog Variables➛choose_your_ai_device","reference":"x_2106073_builds_0_ai_devices","reference_display":"Ai devices","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_name.first_name","label":"3 - Get Catalog Variables➛requestor_name➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["comments"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["comments"]}},{"name":"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_name","label":"3 - Get Catalog Variables➛requestor_name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_your_ai_device.name","label":"3 - Get Catalog Variables➛choose_your_ai_device➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_2106073_builds_0_ai_devices","column_name":"name","choices":[{"order":0.0}],"usedInstances":{"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["comments"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["short_description"]}}]</label_cache>
+        <label_cache>[{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_your_ai_device.name","label":"3 - Get Catalog Variables➛choose_your_ai_device➛Name","reference":"","reference_display":"Name","type":"string","base_type":"string","parent_table_name":"x_2106073_builds_0_ai_devices","column_name":"name","choices":[{"order":0.0}],"usedInstances":{"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["comments"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["short_description"]}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_name","label":"3 - Get Catalog Variables➛requestor_name","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_name.first_name","label":"3 - Get Catalog Variables➛requestor_name➛First name","reference":"","reference_display":"First name","type":"string","base_type":"string","parent_table_name":"sys_user","column_name":"first_name","choices":[{"order":0.0}],"usedInstances":{"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["comments"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["comments"]}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_your_ai_device","label":"3 - Get Catalog Variables➛choose_your_ai_device","reference":"x_2106073_builds_0_ai_devices","reference_display":"Ai devices","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"{{static.4ffb79dcc34a0f10820bbb4599013159}}","label":"Release Management","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf":["approval_conditions"]}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"dc1dffd1-c1e3-4d51-b9c8-f584ef938776":["requested_item"],"f3dc7a87-5e96-46b7-82b6-81d9c5420306":["record"],"bb4f6b06-8fba-423b-9e04-e40a6d0a6bbf":["record"],"474ef39c-a989-474a-aae9-30ad6fc1ff48":["ah_requested_item"]},"attributes":{"default_search_field":"number"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.requestor_company","label":"3 - Get Catalog Variables➛requestor_company","reference":"core_company","reference_display":"Company","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"catalogType":"8","catalogTypeLabel":"Reference"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.delivery_details","label":"3 - Get Catalog Variables➛delivery_details","reference":"","reference_display":"delivery_details","type":"string","base_type":"string","usedInstances":{},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.choose_quantity","label":"3 - Get Catalog Variables➛choose_quantity","reference":"","reference_display":"choose_quantity","type":"string","base_type":"string","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["quantity"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.total_amount","label":"3 - Get Catalog Variables➛total_amount","reference":"","reference_display":"total_amount","type":"string","base_type":"string","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["total_amount"]},"attributes":{"catalogType":"6","catalogTypeLabel":"Single Line Text"}},{"name":"dc1dffd1-c1e3-4d51-b9c8-f584ef938776.businesss_justification","label":"3 - Get Catalog Variables➛businesss_justification","reference":"","reference_display":"businesss_justification","type":"multi_small","base_type":"multi_small","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["description"]},"attributes":{"catalogType":"2","catalogTypeLabel":"Multi Line Text"}},{"name":"Service Catalog_1.request_item.estimated_delivery","label":"Trigger - Service Catalog➛Requested Item Record➛Estimated delivery","reference":"","reference_display":"Estimated delivery","type":"glide_date_time","base_type":"glide_date_time","parent_table_name":"sc_req_item","column_name":"estimated_delivery","usedInstances":{"bc0b3766-3b93-4bac-9c30-851d952fd509":["delivery_date"]}}]</label_cache>
         <master>true</master>
         <name>Order Ai Device</name>
         <natlang/>
@@ -583,7 +583,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>0dd720fdc3cac750820bbb45990131a1</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -591,7 +591,7 @@
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:55</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:38</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow_snapshot>
@@ -745,14 +745,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:41:15</sys_created_on>
         <sys_id>0dd720fdc3cac750820bbb45990131a5</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>9</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:55</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:37</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -830,14 +830,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:41:16</sys_created_on>
         <sys_id>59d720fdc3cac750820bbb45990131e9</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:54</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:37</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -939,13 +939,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:41:16</sys_created_on>
         <sys_id>19d760fdc3cac750820bbb4599013106</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:41:16</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:38</sys_updated_on>
         <ui_id>bc0b3766-3b93-4bac-9c30-851d952fd509</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1WS2/bOBD+KwbPjkFatmP7tkiQUx9AU+RSNwRFjmwuKFIlqTRew/99hxLlZPtAk6KXLKKTOI+PM8Pvo/TpQLQia7JQQFcrtpAFK4oppdPljJWLomRTVQhgJRkTK2rAyDthWgi47l7QoOBOS+DJvWkpLdThoCRTVaXYmWRQnM3UnJ2VK7k8q+bLGVSrYnl+vpjInXMB+N61ngvNe5jj8dbDF9wgOv98yP+mIpZ0dSPs/jdBcjbifGmFjTo+Dyg3OOQiTIgi5o4KehtdFIaL2rU29kb6ROTHmQgrmsY7PI4epF+BuhUh6K2twUa+9a5tcvEbonRojNhvyHpDLvFdRLkbvRVWbCFFb8h4059uF0HZuSzmcyoLKmjF6HJKy7KczVcrypAttAsP+8C1emL88VZBkF43UTv7rJGWbdAWQgj87zZEXWkpEsYxIRp9B37P1WnEh8M1+ESq0YXAebktZ8Phch2hnuCLrjFc8SH7eERi5/HcvPL7ld//R37LnTbKgyXrT5/HpBEeuRTBk/XhG9dTvwxGlGAw9EqDUeEHn4q4b9Iaa8JzicD7T0dvf5OTP2bn6CY7nVepKDYmcB/BKsBqKmECjEktLI7B+T1ZR9+iwYNQ763ZnyJ22kYEJSn2Puh/cHu2oN2ToivAJiX0Eaclz8TpzdUlTvUa8WVsfQ5FyuO8Qz8eBZVoTbx4bOsD3ncn36dEUZoh25m2tu/64ZATwHDRoKVFPSloUrep/r656nrnvn4YirzStptLbtQ4KcxpJWL0umxjKudAwHR85zVKRtstT7rRXTKWUk+2BheTyrivuGeS0kTIVPcEZysmV2i/7Mw3wuvUxFuEweTjOKnhwqD8HlrBGaaLwAyN5RZ4N4VuBN2V1SV3yvgLt7qDXPhxPPyGMKDzn5INZg/ceoT58Ctyz6eMLuh5wcsWiRw4zdcuz7r4/na/7PyjDyf/M9Xx64IHdXzsiPDjBgaBfGt78zh39K53ZGHQPyWM5UuSRG7jxWviZ0r4/C/CNHMFkgsAAA==</values>
+        <values>H4sIAAAAAAAA/+1WS2/bOBD+KwbPjkFatmP7tkiQUx9AU+RSNwRFjmwuKFIlqTRew/99hxLlZPtAk6KXLKKTOI+PM8Pvo/TpQLQia7JQQFcrtpAFK4oppdPljJWLomRTVQhgJRkTK2rAyDthWgi47l7QoOBOS+DJvWkpLdThoCRTVaXYmWRQnM3UnJ2VK7k8q+bLGVSrYnl+vpjInXMB+N61ngvNe5jj8dbDF9wgOv98yP+mIpZ0dSPs/jdBcjbifGmFjTo+Dyg3OOQiTIgi5o6m9Da6KAwXtWtt7I30iciPMxFWNI13eBw9SL8CdStC0Ftbg418613b5OI3ROnQGLHfkPWGXOK7iHI3eius2EKK3pDxpj/dLoKyc1nM51QWVNCK0eWUlmU5m69WlCFbaBce9oFr9cT4462CIL1uonb2WSMt26AthBD4322IutJSJIxjQjT6Dvyeq9OID4dr8IlUowuB83JbzobD5TpCPcEXXWO44kP28YjEzuO5eeX3K7//j/yWO22UB0vWnz6PSSM8cimCJ+vDN66nfhmMKMFg6JUGo8IPPhVx36Q11oTnEoH3n47e/iYnf8zO0U12Oq9SUWxM4D6CVYDVVMIEGJNaWByD83uyjr5Fgweh3luzP0XstI0ISlLsfdD/4PZsQbsnRVeATUroI05LnonTm6tLnOo14svY+hyKlMd5h348CirRmnjx2NYHvO9Ovk+JojRDtjNtbd/1wyEngOGiQUuLelLQpG5T/X1z1fXOff0wFHmlbTeX3KhxUpjTSsToddnGVM6BgOn4zmuUjLZbnnSju2QspZ5sDS4mlXFfcc8kpYmQqe4JzlZMrtB+2ZlvhNepibcIg8nHcVLDhUH5PbSCM0wXgRkayy3wbgrdCLorq0vulPEXbnUHufDjePgNYUDnPyUbzB649Qjz4Vfknk8ZXdDzgpctEjlwmq9dnnXx/e1+2flHH07+Z6rj1wUP6vjYEeHHDQwC+db25nHu6F3vyMKgf0oYy5ckidzGi9fEz5Tw+V+m4kiNkgsAAA==</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=19d760fdc3cac750820bbb4599013106"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -1016,10 +1016,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-13 12:41:16</sys_created_on>
         <sys_id>55d720fdc3cac750820bbb45990131fd</sys_id>
-        <sys_mod_count>4</sys_mod_count>
+        <sys_mod_count>6</sys_mod_count>
         <sys_scope display_value="BuildSafety">b4ed1f78c3750f10820bbb45990131ce</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:55</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:38</sys_updated_on>
         <ui_id>1221a9bd-21ce-4ea9-8632-df050a0fbe82</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1VXU/bMBT9K8jPbeUkTWn7hkBISGxIA/Gyoej6I62Fa2e2A2RV//uu89Ei1mlD43EPleLje6/POfFptsTWoaqDv7Nn3quVIcuvDyOiTMTweUtKbZ+v7UrxK+MDGC5vG38lyJKI05xKWgqezYHj8zyljLFpvljQJEtOORkRAxuJldwaoYKyBqEn0HXEtlusLWeMzsbzksF4mmZsvJB0OpZTCjOBP8bKCVSVs9hT4NlB7nbfakoz0aFS4DyhfKWhuf/gsXyttHCyt6MCh0qCdGS5fbOlohULyMs8oTnP0lmWUprOpwmbZSxJRQZyOsOBGpjUWHr+yosj9oSmipAPTplVv77uW28H0DoRqaR0RORLkEYg5WUJ2ssR2YAREKxryDK4GgEnQdwY3ewr1soEnEZi7YtXP2ScRGmsLCXq4rLb3S+L3uMOLi8gAFKpeahdX8rXVnHpO0eELKHW4fw11hXcVK3KtiUA00O31fXGfO7MIPsBwytFpPZIQlZRaeTeCylv1/b5y8DyUpnWlX5TWw56v4KA3rE6RD5bIrXc4KBigy8cHS3iW1dtM3LZTFYaF5N47/HQmIkJ8Eh8gsbC5BLxixa+B6eiik84BpvxLvjCc6eqQVt7ONmNiG/8uQbvDxrR3OJ7HRl2inttRWdPbGkHneHBT7KXsRt9bBqLFjhEkq8lfzwprTsZ4vFrvo7WvC8sJYUyWfDkeFggOxaWky4Dv9fwntwkf8hNj/xVcPL8f27+OTeRJgOveNF+d3Bc/Ov6wOA8xEveHbo3myuP3O4idjV87eJGgzcqxusAPVv3GFUdsN1PNijXEjcHAAA=</values>
@@ -1092,11 +1092,11 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c2d760fdc3cac750820bbb45990131b9</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-13 12:46:56</sys_updated_on>
+        <sys_updated_on>2026-07-18 16:07:39</sys_updated_on>
         <trigger display_value="">46d760fdc3cac750820bbb4599013186</trigger>
     </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=1a9f547dc38ac750820bbb4599013154"/>
